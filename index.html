@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Login</title>
+    <link  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+        <style type="text/css">
+            #container {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    height: 200vh;
+            }
+            form{
+                border-radius: 10px;
+                background-color: #828282 !important;
+                color: white ;
+                
+            }
+            .tombol-login {
+
+            }  
+            .warna-merah{
+                background-color: #ff0000;
+            }  
+            .button{
+                width: 100%;
+            } 
+           
+        </style>
+</head>
+<body>
+    <div id="container"> 
+        <form class="border border-danger border-3 p-5 warna-hijau" action="login.php" method="POST">
+            <div style="text-align: center;">
+                <img src="https://unnes.ac.id/wp-content/uploads/2022/11/logo-unnes-horizontal-white-yellow.png" style="width: 100px; "/>
+            </div>
+            <p style="text-align: center; font-size: 25px; margin-top:25px;">Login</p>
+            <label class="form-label" >username</label>
+            <input name="username" class="form-control"><!--username-->
+            <label>password</label>
+            <input name="password" type="password" class="form-control" style="margin-bottom: 10px;"><!--password-->
+            <button type="submit" class="btn btn-primary tombol-login warna-merah button">Login</button>
+        </form>
+    </div>
+</body>
+</html>
