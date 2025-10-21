@@ -18,7 +18,7 @@ if ($username == $username_valid && $password == $password_valid){
         'login_at' => date('Y-m-d H:i:s')
     ];
     // jika benar
-    echo "selamat datang: ". $username . ',anda telah login sebanyak:' .count($_SESSION['login']) . 'kali';
+    echo "selamat datang aku ubah ini yahh: ". $username . ',anda telah login sebanyak:' .count($_SESSION['login']) . 'kali';
     
     echo '<br>';
     echo '<a href="logout.php">Logout</a>';
